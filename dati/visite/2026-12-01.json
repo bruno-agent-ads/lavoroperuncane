@@ -1,0 +1,14 @@
+{
+ "giorno": "2026-12-01",
+ "totale": 13,
+ "pagine": {
+  "/cane-shampoo/": 3,
+  "/gatto-laser/": 3,
+  "/smarrito/barletta-andria-trani/": 2,
+  "smarrito-chip": 1,
+  "/smarrito/bari/": 1,
+  "/veterinari-notte/brindisi/": 1,
+  "/animali/guppy/": 1,
+  "/animali/tartaruga-sulcata/": 1
+ }
+}
