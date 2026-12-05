@@ -1,0 +1,20 @@
+{
+ "giorno": "2026-12-04",
+ "totale": 18,
+ "pagine": {
+  "/": 3,
+  "/gatto-collarino/": 2,
+  "/cane-bastone/": 2,
+  "cartello-link": 1,
+  "cartello-stampa": 1,
+  "crocchetta": 1,
+  "smarrito-avviso": 1,
+  "/smarrito/cartello/": 1,
+  "/smarrito/bari/": 1,
+  "/rubato/": 1,
+  "/quanto-costa/ecografia/": 1,
+  "/animali/weimaraner/": 1,
+  "/animali/cane-corso/": 1,
+  "/smarrito/avviso/": 1
+ }
+}
